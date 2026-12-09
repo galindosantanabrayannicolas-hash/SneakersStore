@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNEAKER STORE | Sneakers exclusivos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header class="navbar">
+        <a href="#" class="logo">SNEAKER<span>STORE.</span></a>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Sneakers</a>
+            <a href="#nosotros">Nosotros</a>
+        </nav>
+
+        <button class="cart-button" onclick="toggleCart()">
+            🛒 Carrito <span id="cart-count">0</span>
+        </button>
+    </header>
+
+    <!-- PORTADA -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <p class="subtitle">STEP INTO THE CULTURE</p>
+            <h1>YOUR STYLE.<br>YOUR <span>RULES.</span></h1>
+            <p>Encuentra los sneakers que definen tu estilo.</p>
+            <a href="#productos" class="hero-button">EXPLORAR COLECCIÓN</a>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <main id="productos">
+        <section class="products-section">
+            <div class="section-heading">
+                <p class="subtitle">NUESTRA SELECCIÓN</p>
+                <h2>ÚLTIMOS <span>DROPS.</span></h2>
+            </div>
+
+            <div class="filters">
+                <input type="text" id="search" placeholder="Buscar sneakers...">
+
+                <select id="brand-filter">
+                    <option value="Todos">Todas las marcas</option>
+                    <option value="Nike">Nike</option>
+                    <option value="Jordan">Jordan</option>
+                    <option value="Adidas">Adidas</option>
+                </select>
+            </div>
+
+            <div class="products-grid" id="products-container">
+                <!-- JavaScript cargará los productos aquí -->
+            </div>
+        </section>
+    </main>
+
+    <!-- NOSOTROS -->
+    <section class="about" id="nosotros">
+        <p class="subtitle">SOBRE NOSOTROS</p>
+        <h2>MORE THAN <span>SNEAKERS.</span></h2>
+        <p>
+            No vendemos solamente sneakers. Representamos una cultura,
+            una identidad y una forma de expresar quién eres.
+        </p>
+    </section>
+
+    <!-- CARRITO -->
+    <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+
+    <aside class="cart-panel" id="cart-panel">
+        <div class="cart-header">
+            <h2>MI CARRITO</h2>
+            <button onclick="toggleCart()" class="close-cart">✕</button>
+        </div>
+
+        <div id="cart-items" class="cart-items">
+            <p class="empty-cart">Tu carrito está vacío.</p>
+        </div>
+
+        <div class="cart-footer">
+            <h3>Total: <span id="cart-total">$0</span></h3>
+            <button class="checkout-button" onclick="checkout()">
+                FINALIZAR PEDIDO
+            </button>
+        </div>
+    </aside>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <h2>SNEAKER<span>STORE.</span></h2>
+        <p>© 2026 SNEAKER STORE - Todos los derechos reservados.</p>
+    </footer>
+    
+<!-- VENTANA DE NOTIFICACIONES -->
+<div
+ id="toast" class="toast">
+</div>
+
+
+    <script src="js/app.js"></script>
+</body>
+</html>
